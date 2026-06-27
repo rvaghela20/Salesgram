@@ -501,12 +501,10 @@ function formatLeadCard(lead: any, baseUrl: string): { text: string; inlineKeybo
   const inlineKeyboard: any = {
     inline_keyboard: [
       [
-        { text: '🔄 Status', callback_data: `show_status_menu:${lead.Id}` },
-        { text: '📝 Log Note', callback_data: `prompt_note:${lead.Id}` },
-        { text: '✉️ AI Follow-up', callback_data: `draft_email:${lead.Id}` }
-      ],
-      [
-        { text: '🗑️ Delete Lead', callback_data: `prompt_delete:${lead.Id}` }
+        { text: '🔄', callback_data: `show_status_menu:${lead.Id}` },
+        { text: '📝', callback_data: `prompt_note:${lead.Id}` },
+        { text: '✉️', callback_data: `draft_email:${lead.Id}` },
+        { text: '🗑️', callback_data: `prompt_delete:${lead.Id}` }
       ]
     ]
   };
