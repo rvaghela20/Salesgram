@@ -27,7 +27,7 @@ async function tryClientCredentials(env) {
     client_secret: env.SF_CLIENT_SECRET
   });
 
-  const loginUrl = env.SF_LOGIN_URL || 'https://rohit-vaghela-dev-ed.develop.my.salesforce.com/services/oauth2/token';
+  const loginUrl = env.SF_LOGIN_URL || 'https://<YOUR_ORG_SUBDOMAIN>.develop.my.salesforce.com/services/oauth2/token';
   console.log("Login URL:", loginUrl);
 
   try {
